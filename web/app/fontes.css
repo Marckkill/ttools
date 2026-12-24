@@ -1,0 +1,45 @@
+.src-text{font-size:16px;line-height:1.78;color:#dedbd8;overflow-wrap:anywhere}
+.src-text h2{font-size:28px;margin:24px 0 12px;color:var(--gold);scroll-margin-top:26px}
+.src-text p{margin:0 0 15px}
+.src-text strong{color:var(--ink)}
+.src-table{overflow:auto;margin:18px 0;border:1px solid var(--line);border-radius:7px}
+.src-table table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.5;overflow-wrap:normal}
+.src-table th,.src-table td{padding:9px 13px;text-align:left;vertical-align:top}
+.src-table th{background:#302628;color:var(--gold)}
+.src-table tr:nth-child(odd){background:var(--panel)}
+.ref-content>.enc-controls{margin-bottom:14px}
+.src-text .x-page,.src-text .x-ameacas{color:var(--gold)}
+.src-text .x-pericias,.src-text .x-racas{color:#98cbb4}
+@media(max-width:850px){
+  .src-text{font-size:15px}
+}
+.src-text h3{margin:18px 0 12px;color:var(--gold);scroll-margin-top:25px}
+.src-text ul{margin:0 0 10px;padding-left:20px}
+.edit-sheet{margin:12px 0}
+.entry-text h2,.entry-text h3{font-size:24px}
+.entry-text .xref{font-weight:inherit}
+.volume{background:var(--panel);border:1px solid var(--line);border-radius:9px;margin:0 0 12px;overflow:hidden}
+.volume a:hover{color:var(--gold);background:#ffffff05}
+.volume details{border-top:1px solid var(--line);background:#141417}
+.volume summary{cursor:pointer;color:#d4b993;font-size:13px;padding:9px 21px}
+@media(max-width:760px){
+  .listing .heading{flex-wrap:wrap;gap:10px}
+}
+.src-table th{color:#f8d19a;text-align:left;position:sticky;top:0;z-index:1}
+.src-table thead th{background:#3a2925}
+.src-table tbody th{position:static;text-align:center;color:#eac394;background:#292326}
+.src-table tr:hover td{background:#ffdbac09}
+.src-table{max-height:78dvh;scrollbar-color:#635244 #1b1919}
+.src-table td{min-width:4em}
+.src-table tr>td:first-child{color:var(--ink);font-weight:550}
+#illustration{padding:0;width:96vw;max-width:none;height:95dvh;max-height:none;overflow:hidden;background:#141315}
+#illustration[open]{display:flex;flex-direction:column}
+#illustration .ref-top{flex:none;gap:8px;padding:7px 12px}
+#illustration .ref-top strong{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-right:auto;color:var(--gold);font-size:14px}
+#illustration button[data-view=fit]{padding:7px;color:var(--gold);font-size:14px}
+@media(max-width:550px){
+  #illustration .ref-top{gap:0;flex-wrap:wrap;justify-content:space-evenly}
+  #illustration .ref-top strong{width:100%;text-align:center}
+  .src-table td,.src-table th{font-size:13px;padding:7px 9px}
+  .src-table td{min-width:5em}
+}

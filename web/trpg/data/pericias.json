@@ -1,0 +1,21 @@
+[
+{"key":"pericias-basico-83-acrobacia","book":"basico","cat":"pericias","page":83,"name":"Acrobacia","kind":"Destreza","attr":"Destreza","training":"Não","armor":"Sim"},
+{"key":"pericias-basico-83-adestrar-animais","book":"basico","cat":"pericias","page":83,"name":"Adestrar Animais","kind":"Carisma","attr":"Carisma","training":"Sim","armor":"Não"},
+{"key":"pericias-basico-83-atletismo","book":"basico","cat":"pericias","page":83,"name":"Atletismo","kind":"Força","attr":"Força","training":"Não","armor":"Sim"},
+{"key":"pericias-basico-84-atuacao","book":"basico","cat":"pericias","page":84,"name":"Atuação","kind":"Carisma","attr":"Carisma","training":"Não","armor":"Não"},
+{"key":"pericias-basico-84-cavalgar","book":"basico","cat":"pericias","page":84,"name":"Cavalgar","kind":"Destreza","attr":"Destreza","training":"Não","armor":"Não"},
+{"key":"pericias-basico-85-conhecimento","book":"basico","cat":"pericias","page":85,"name":"Conhecimento","kind":"Inteligência","attr":"Inteligência","training":"Sim","armor":"Não"},
+{"key":"pericias-basico-85-cura","book":"basico","cat":"pericias","page":85,"name":"Cura","kind":"Sabedoria","attr":"Sabedoria","training":"Não","armor":"Não"},
+{"key":"pericias-basico-86-diplomacia","book":"basico","cat":"pericias","page":86,"name":"Diplomacia","kind":"Carisma","attr":"Carisma","training":"Não","armor":"Não"},
+{"key":"pericias-basico-86-enganacao","book":"basico","cat":"pericias","page":86,"name":"Enganação","kind":"Carisma","attr":"Carisma","training":"Não","armor":"Não"},
+{"key":"pericias-basico-87-furtividade","book":"basico","cat":"pericias","page":87,"name":"Furtividade","kind":"Destreza","attr":"Destreza","training":"Não","armor":"Sim"},
+{"key":"pericias-basico-87-identificar-magia","book":"basico","cat":"pericias","page":87,"name":"Identificar Magia","kind":"Inteligência","attr":"Inteligência","training":"Sim","armor":"Não"},
+{"key":"pericias-basico-87-iniciativa","book":"basico","cat":"pericias","page":87,"name":"Iniciativa","kind":"Destreza","attr":"Destreza","training":"Não","armor":"Não"},
+{"key":"pericias-basico-87-intimidacao","book":"basico","cat":"pericias","page":87,"name":"Intimidação","kind":"Carisma","attr":"Carisma","training":"Não","armor":"Não"},
+{"key":"pericias-basico-87-intuicao","book":"basico","cat":"pericias","page":87,"name":"Intuição","kind":"Sabedoria","attr":"Sabedoria","training":"Não","armor":"Não"},
+{"key":"pericias-basico-88-ladinagem","book":"basico","cat":"pericias","page":88,"name":"Ladinagem","kind":"Destreza","attr":"Destreza","training":"Sim","armor":"Sim"},
+{"key":"pericias-basico-88-obter-informacao","book":"basico","cat":"pericias","page":88,"name":"Obter Informação","kind":"Carisma","attr":"Carisma","training":"Não","armor":"Não"},
+{"key":"pericias-basico-89-oficio","book":"basico","cat":"pericias","page":89,"name":"Ofício","kind":"Inteligência","attr":"Inteligência","training":"Não","armor":"Não"},
+{"key":"pericias-basico-90-percepcao","book":"basico","cat":"pericias","page":90,"name":"Percepção","kind":"Sabedoria","attr":"Sabedoria","training":"Não","armor":"Não"},
+{"key":"pericias-basico-90-sobrevivencia","book":"basico","cat":"pericias","page":90,"name":"Sobrevivência","kind":"Sabedoria","attr":"Sabedoria","training":"Não","armor":"Não"}
+]

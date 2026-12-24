@@ -1,0 +1,28 @@
+/* Cores do t20. O resto vem das folhas comuns. */
+[data-sys=t20]{--accent:#ea5149}
+[data-sys=t20] .brand img{filter:drop-shadow(0 0 10px #fa3d3922)}
+[data-sys=t20] nav .current:after{background:var(--accent);box-shadow:0 -2px 14px #cc3a3666}
+[data-sys=t20] .current .icon{color:var(--accent)}
+[data-sys=t20] .red{background:linear-gradient(#bd3934,#a52a28);border:1px solid #db5149}
+[data-sys=t20] .row.active{border-left-color:var(--accent);background:#412427}
+[data-sys=t20] .row.active strong{color:#ffdbb0}
+[data-sys=t20] #dice-stage{background:radial-gradient(ellipse closest-side,#54232d55,transparent)}
+[data-sys=t20] #enc-count{background:#753130}
+[data-sys=t20] .enc-controls{border:1px solid #854038;background:#462425;color:#ffceac}
+[data-sys=t20] .enc-summary{background:linear-gradient(105deg,#372424,#241e20);border-top:1px solid #593835}
+[data-sys=t20] .enc-progress{background:#493332}
+[data-sys=t20] .enc-progress i{background:linear-gradient(90deg,#be4337,#f2b270)}
+[data-sys=t20] .enc-options input{accent-color:#ba3936}
+[data-sys=t20] #enc-pool .in-encounter{background:#342122;border-left-color:var(--accent)}
+[data-sys=t20]{--accent:#fa6860}
+[data-sys=t20] #nav a.current .icon,[data-sys=t20] #tools a.current .icon{color:var(--accent)}
+[data-sys=t20] #dice{border:1px solid #a63837;background:#a93131}
+[data-sys=t20] #rail a.current{color:#ff8680;background:#482528}
+[data-sys=t20] #columns .sorted svg{color:var(--accent)}
+[data-sys=t20] .db-table .row.active{background:#382023;box-shadow:inset 3px 0 var(--accent)}
+[data-sys=t20] .db-table .row.active strong{color:#ffb2a8}
+[data-sys=t20] #full a.active{box-shadow:inset 3px 0 var(--accent);background:#352125}
+[data-sys=t20] #scope [aria-pressed=true]{border-color:var(--accent)}
+[data-sys=t20] #detail.illustrated .enc-controls{background:#351a1ada;color:#ffddc6}
+[data-sys=t20] #open-filters span:not(:empty){background:#883633}
+[data-sys=t20] .special-grid .row.active strong{background:#382023}

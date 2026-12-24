@@ -1,0 +1,6 @@
+services:
+  ttools:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "${PORTA:-8080}:80"

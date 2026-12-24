@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="pt-BR" class="b" data-sys="t20">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101013">
+  <title>T20 Tools</title>
+  <link rel="icon" href="../app/d20-t20.svg">
+  <link rel="stylesheet" href="../app/style.css">
+  <link rel="stylesheet" href="../app/encontros.css">
+  <link rel="stylesheet" href="../app/fontes.css">
+  <link rel="stylesheet" href="../app/database.css">
+  <link rel="stylesheet" href="../app/mesa.css">
+  <link rel="stylesheet" href="../app/interface.css">
+  <link rel="stylesheet" href="../app/t20.css">
+  <link rel="stylesheet" href="../app/b.css">
+  <script type="module" src="../app/app.js"></script>
+</head>
+<body>
+<header>
+  <div class="bar">
+    <button class="square" id="menu" aria-label="Menu" aria-expanded="false" aria-controls="rail"></button>
+    <div id="top-search" role="search"></div>
+  </div>
+</header>
+<!-- Fora da vista: pontos de apoio da busca rápida e do rolador. -->
+<div hidden id="nav"></div>
+<button type="button" hidden id="dice"></button>
+<button hidden id="veil" aria-label="Fechar menu"></button>
+<aside id="rail" aria-label="Menu">
+  <a class="brand" href="../" title="Início"><img src="../app/d20-t20.svg" alt="" width="28">T20 Tools</a>
+  <button type="button" id="b-slim"></button>
+  <nav id="top-nav" aria-label="Ferramentas"></nav>
+  <div id="rail-list"></div>
+  <a class="outline" href="../licencas/">Licenças</a>
+</aside>
+<main id="main"><div class="wrap empty">Carregando…</div></main>
+<dialog id="reference" aria-label="Referência"></dialog>
+<div id="peek" popover="manual" role="region" aria-label="Prévia da referência"></div>
+<dialog id="illustration" aria-label="Ilustração"></dialog>
+<dialog id="roller" aria-label="Rolar dados"></dialog>
+<div role="status" id="notice" hidden></div>
+</body>
+</html>

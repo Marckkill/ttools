@@ -1,0 +1,25 @@
+{
+  "books": [
+    {
+      "id": "basico",
+      "name": "Livro Básico",
+      "kind": "Básicos",
+      "group": "Básicos",
+      "offset": 1
+    }
+  ],
+  "entries": [
+    "racas.json",
+    "classes.json",
+    "pericias.json",
+    "talentos.json",
+    "magias.json",
+    "equipamentos.json",
+    "ameacas.json",
+    "condicoes.json",
+    "tabelas.json"
+  ],
+  "relations": [
+    "relacoes.json"
+  ]
+}

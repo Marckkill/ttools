@@ -1,0 +1,13 @@
+# ENDERECO vazio atende HTTP na porta 80. Com um domínio, o Caddy cuida do HTTPS.
+{$ENDERECO::80} {
+	root * /srv
+	encode zstd gzip
+	header {
+		-Server
+		Cache-Control no-cache
+		Content-Security-Policy "default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+		Referrer-Policy no-referrer
+		X-Content-Type-Options nosniff
+	}
+	file_server
+}

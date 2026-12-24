@@ -1,0 +1,16 @@
+# docker compose -f compose.https.yaml up -d --build
+services:
+  ttools:
+    build: .
+    restart: unless-stopped
+    environment:
+      ENDERECO: ${DOMINIO:?defina DOMINIO no arquivo .env}
+    ports:
+      - "80:80"
+      - "443:443"
+      - "443:443/udp"
+    volumes:
+      - certificados:/data
+
+volumes:
+  certificados:
