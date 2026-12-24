@@ -84,8 +84,8 @@ body:has(#quick[open]){overflow:hidden}
   .enc-summary b{font-size:21px}
   .enc-summary small{font-size:11px}
   #facets select{padding-inline:4px}
-  #query{font-size:16px}
-  #query::placeholder{font-size:13px}
+  #query,#enc-query{font-size:16px}
+  #query::placeholder,#enc-query::placeholder{font-size:13px}
 }
 @media(max-width:365px){
   #encounter .enc-toolbar .enc-btn svg{display:none}

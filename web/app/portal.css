@@ -6,9 +6,7 @@ body{margin:0;display:grid;grid-template-rows:1fr auto;place-items:center;min-he
 #valley{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
 main{text-align:center;padding:clamp(24px,6vh,70px) 0 32px;width:min(90vw,510px)}
 h1{margin:0;font-family:Cinzel,Georgia,serif;font-weight:700}
-.seal{display:grid;place-items:center;width:120px;height:120px;margin:0 auto 18px;position:relative}
-.seal img{width:100%;position:absolute}
-.seal span{font-size:52px;line-height:1;letter-spacing:-.05em;padding-right:.05em;color:#e5b978}
+.seal{display:block;width:120px;height:120px;margin:0 auto 18px}
 .title{display:block;color:#f1f0ee;font-size:clamp(25px,5vw,32px);line-height:1.2;letter-spacing:-.025em}
 nav{display:flex;justify-content:center;align-items:center;gap:16px;margin-top:38px}
 .t20{--accent:#ff8680;--border:#633134;--bg:#291b1f;--hover:#402327}
@@ -27,12 +25,10 @@ nav a:hover,nav a:focus-visible{background:var(--hover);border-color:var(--accen
   nav a{height:58px;font-size:15px}
   nav a img{width:26px}
   .seal{width:105px;height:105px;margin-bottom:14px}
-  .seal span{font-size:46px}
 }
 @media(max-height:490px) and (orientation:landscape){
   main{padding:16px 0;width:min(90vw,470px)}
   .seal{width:84px;height:84px;margin-bottom:8px}
-  .seal span{font-size:36px}
   .title{font-size:24px}
   nav{flex-direction:row;margin-top:24px;gap:10px}
   nav a{height:54px;font-size:14px;padding:0 12px;gap:8px}
