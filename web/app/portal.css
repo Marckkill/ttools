@@ -49,3 +49,8 @@ nav a:is(:focus-visible,:hover) svg{transform:translateX(3px)}
 .intro+nav{margin-top:28px}
 @media(max-width:540px){.intro{font-size:13px}.intro+nav{margin-top:23px}}
 @media(max-height:490px) and (orientation:landscape){.intro{display:none}.intro+nav{margin-top:20px}}
+
+.kofi{display:inline-block;margin-top:28px;padding:11px 22px;background:#00b9fe;color:#fff;border-radius:24px;font:650 14px/20px Inter,system-ui,sans-serif;text-decoration:none;white-space:nowrap}
+.kofi:hover{background:#33c7fe}
+.kofi:focus-visible{outline:2px solid #e5b978;outline-offset:5px}
+@media(max-height:490px) and (orientation:landscape){.kofi{margin-top:14px;padding:7px 18px}}

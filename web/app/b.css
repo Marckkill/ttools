@@ -509,7 +509,9 @@ button.b-tab:hover{background:var(--hov);color:var(--ink)}
   .b-pane{position:static;max-height:75dvh;min-height:180px}
   .b-pane>header{cursor:default;touch-action:auto}
 }
-.b #apoio{flex:none;display:block}
+.b .kofi{flex:none;align-self:center;padding:12px 22px;background:#00b9fe;color:#fff;border-radius:24px;font:650 15px/20px Inter,system-ui,sans-serif;text-decoration:none;white-space:nowrap}
+.b .kofi:hover{background:#33c7fe}
+@media(max-width:650px){.b .kofi{padding:9px 12px;font-size:13px}}
 #b-split{display:none}
 @media screen and (min-width:901px){
   .b body:has(#main>.listing)>header{margin-right:var(--side)}
