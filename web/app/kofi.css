@@ -1,0 +1,23 @@
+#apoio{flex:none;display:grid;align-items:center;justify-items:center;width:176px;height:48px}
+#apoio>*{grid-area:1/1}
+body>#apoio{position:fixed;top:9px;right:24px;z-index:5}
+.kofi{padding:12px 22px;border-radius:24px;background:#fcbf47;color:#323842;font:650 15px/20px Inter,system-ui,sans-serif;text-decoration:none;white-space:nowrap}
+.kofi:hover{background:#ffce6b}
+.kofi:focus-visible{outline:2px solid #fcbf47;outline-offset:3px}
+#apoio:has(#kofi iframe[style*="color-scheme"]) .kofi{visibility:hidden}
+#kofi{width:100%;min-width:0;pointer-events:none}
+#kofi :is(.floatingchat-container-wrap,.floatingchat-container-wrap-mobi){position:relative;inset:auto;width:100%;height:48px;pointer-events:auto}
+#kofi :is(.floatingchat-container,.floatingchat-container-mobi){position:static;border:0;width:100%;height:48px}
+/* O widget mede a altura pelo botão no rodapé; aqui ele fica no topo e daria sempre o mínimo. */
+#kofi :is(.floating-chat-kofi-popup-iframe,.floating-chat-kofi-popup-iframe-mobi){position:fixed;inset:calc(var(--bar,66px) + 6px) 24px auto auto;max-width:calc(100vw - 36px);max-height:calc(100dvh - var(--bar,66px) - 12px);pointer-events:auto}
+#kofi :is(.floating-chat-kofi-popup-iframe,.floating-chat-kofi-popup-iframe-mobi)[style*="opacity: 1"]{min-height:min(690px,calc(100dvh - var(--bar,66px) - 12px))}
+#kofi :is(.floating-chat-kofi-popup-iframe,.floating-chat-kofi-popup-iframe-mobi)[style*="opacity: 0"]{pointer-events:none}
+@media screen and (min-width:901px){
+  .b body:has(#main>.listing) #kofi :is(.floating-chat-kofi-popup-iframe,.floating-chat-kofi-popup-iframe-mobi){right:calc(var(--side) + 24px)}
+}
+@media(max-width:650px){
+  #kofi{display:none}
+  #apoio{width:auto;height:42px}
+  body>#apoio{right:12px}
+  #apoio .kofi{visibility:visible!important;padding:9px 12px;font-size:13px}
+}

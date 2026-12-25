@@ -11,7 +11,7 @@
 [![Sem build](https://img.shields.io/badge/build-nenhum-8dc7ff?style=flat-square&labelColor=18191d)](docs/codigo.md)
 [![Sem dependências](https://img.shields.io/badge/depend%C3%AAncias-0-ff8680?style=flat-square&labelColor=18191d)](docs/codigo.md)
 
-[Começar](#começar) · [Hospedar](docs/hospedagem.md) · [Dados](docs/dados.md) · [Código](docs/codigo.md) · [Licenças](#licenças)
+**[Testar no navegador](https://marckkill.github.io/ttools/)** · [Começar](#começar) · [Hospedar](docs/hospedagem.md) · [Dados](docs/dados.md) · [Código](docs/codigo.md) · [Licenças](#licenças)
 
 <img src="docs/img/compendio.webp" width="100%" alt="Compêndio aberto em uma ameaça, com lista, filtros e estatísticas">
 
@@ -41,6 +41,10 @@ O TTools reúne dois sistemas de regras abertas em português: **T20**, em verme
 <td><img src="docs/img/inicio.webp" alt="Tela inicial com os dois sistemas"><p align="center">Início</p></td>
 </tr>
 </table>
+
+## Testar
+
+O site está no ar em **https://marckkill.github.io/ttools/**, com os mesmos dados deste repositório.
 
 ## Começar
 
